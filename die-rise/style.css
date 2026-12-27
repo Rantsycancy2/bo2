@@ -133,6 +133,7 @@ svg text { fill: var(--ink); font-weight: 600; }
 .spot { cursor: pointer; }
 .spot circle { fill: var(--deep); }
 .spot[aria-pressed="true"] circle { fill: var(--red); }
+.facing { fill: light-dark(#b45309, #ffc04d); stroke: var(--floor); stroke-width: 3; paint-order: stroke; pointer-events: none; }
 .spot text { fill: #fff; text-anchor: middle; dominant-baseline: central; }
 svg [aria-pressed="true"] { background: none; }
 .mark { fill: var(--red); }

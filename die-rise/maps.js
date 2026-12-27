@@ -25,6 +25,13 @@
             const [a, b] = turn(x, y);
             return `<g class="spot" data-s="${i}" role="button" tabindex="0" aria-label="Spawn ${i + 1}"><circle cx="${a}" cy="${-b}" r="29"/><text x="${a}" y="${-b}" font-size="31">${i + 1}</text></g>`;
           })
+          .join("") +
+        // Which way you face, drawn over the numbers so that a neighbouring spawn can't hide it.
+        spawns
+          .map(([x, y, , facing]) => {
+            const [a, b] = turn(x, y);
+            return `<path class="facing" d="M29 -11L58 0L29 11L35 0z" transform="translate(${a} ${-b}) rotate(${-facing - 45})"/>`;
+          })
           .join("");
     },
     top(svg) {

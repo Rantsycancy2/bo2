@@ -8,12 +8,12 @@
   const WINDS = ["north", "south", "east", "west"]; // the order the game's script lists them in
   // First roll of each choice, counted from 1.
   const ROLL = { tower: 36, spawns: 57, character: 77, parts: 83 };
-  // Map file order. The third number says which side the spawn belongs to (0 = either).
+  // Map file order. The third number says which side the spawn belongs to (0 = either), the fourth which way you face (the game’s yaw, in degrees).
   const SPAWNS = [
-    [1423, 1291, 2], [1709, 1159, 2], [1381, 1373, 2], [1667, 1373, 2], [1783, 1237, 2],
-    [1783, 1153, 2], [1337, 1417, 2], [1333, 1329, 2], [1523, 1275, 1], [1519, 1545, 2],
-    [1596, 1320, 2], [1391, 1529, 2], [1327, 1491, 1], [1587, 1259, 1], [1455, 1549, 2],
-    [1547, 1473, 2], [1599, 1425, 2], [1331, 1551, 1], [1659, 1265, 2],
+    [1423, 1291, 2, 270], [1709, 1159, 2, 263], [1381, 1373, 2, 270], [1667, 1373, 2, 245], [1783, 1237, 2, 228],
+    [1783, 1153, 2, 230], [1337, 1417, 2, 285], [1333, 1329, 2, 260], [1523, 1275, 1, 287], [1519, 1545, 2, 270],
+    [1596, 1320, 2, 270], [1391, 1529, 2, 290], [1327, 1491, 1, 296], [1587, 1259, 1, 260], [1455, 1549, 2, 270],
+    [1547, 1473, 2, 270], [1599, 1425, 2, 270], [1331, 1551, 1, 280], [1659, 1265, 2, 240],
   ];
   const PARTS = 7; // door, bellows, compressor, whistle, CO2, cooker, handle
   const POWER = [null, null, null, null, 0, 0, 1]; // which spot of a Sliquifier part is on the power floor
