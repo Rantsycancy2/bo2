@@ -124,6 +124,12 @@ ul { margin: 6px 0; padding-left: 1.1em; }
 svg { display: block; width: 100%; height: auto; }
 svg text { fill: var(--ink); font-weight: 600; }
 .walk { stroke: var(--floor); stroke-linecap: round; stroke-linejoin: round; fill: none; }
+.floor { fill: var(--floor); stroke: var(--soft); stroke-width: 6; stroke-linejoin: round; }
+.stairs { fill: light-dark(#f3f7f6, #35515a); stroke: var(--soft); stroke-width: 3; stroke-linejoin: round; }
+.tread { stroke: var(--soft); stroke-width: 2; opacity: 0.6; }
+.rail { fill: none; stroke: light-dark(#8a6d2f, #c9a75a); stroke-width: 9; stroke-linejoin: round; stroke-linecap: round; }
+.thing { fill: light-dark(#b9a184, #6d5842); }
+.gap { stroke: light-dark(#8a6d2f, #c9a75a); stroke-width: 14; }
 .spot { cursor: pointer; }
 .spot circle { fill: var(--deep); }
 .spot[aria-pressed="true"] circle { fill: var(--red); }
